@@ -82,7 +82,10 @@ python -m pytest --cov=app --cov-report=term-missing
 
 ## Screenshots
 
-_TODO: add your screenshots here (login, events, booking, my bookings, admin)._
+User: 
+
+Admin:
+
 
 ## Test report
 
@@ -90,9 +93,7 @@ See [docs/test-report.txt](docs/test-report.txt) (47 passed, 92% coverage).
 
 ## My AI Usage
 
-_Edit this section so it is true for YOU before you submit._
-
-- **Tools used:** Claude (Anthropic) for brainstorming edge cases, TDD commit steps and code reviews, and for generating the remaining backend, tests, and React/Tailwind frontend from the kata requirements.
-- **How I used it:** TODO - describe in your own words what you asked for and what you reviewed or changed yourself.
-- **Reflection:** TODO - write your honest reflection on how AI helped and what you learned.
+- **Tools used:** Claude (Anthropic) for brainstorming edge cases, structuring TDD commit steps, and generating the FastAPI backend, `pytest` test suites, and React/Tailwind frontend; Gemini (Antigravity) for reviewing the Git history, troubleshooting the local Vite/FastAPI setup, and finalizing documentation.
+- **How I used it:** I used structured prompts—breaking the kata into incremental TDD steps rather than generating everything at once—to scaffold the FastAPI authentication, event management, search, and booking/cancellation logic, the `pytest` test suites (`test_auth.py`, `test_events.py`, `test_search.py`, `test_booking.py`, `test_cancel.py`), and the React + Vite + Tailwind components. Afterward, I manually ran the `pytest` suite and started both the FastAPI and Vite servers to test the full flow in the browser, reviewed the generated code against the kata requirements, and verified edge cases such as seat-count validation, JWT authentication, and API proxy configuration.
+- **Reflection:** AI significantly accelerated boilerplate setup and helped surface edge cases—such as preventing overselling with an atomic SQL seat update, storing the price at booking time, blocking bookings or cancellations after an event starts, and rejecting invalid or expired JWT tokens. Treating AI output as a first draft rather than final code was essential; running the automated test suite and testing the live UI caught setup issues and made sure every business rule worked as intended while helping me learn how FastAPI, SQLAlchemy, JWT auth, and React integrate cleanly.
 - Unedited chat exports are in `prompts/`.
