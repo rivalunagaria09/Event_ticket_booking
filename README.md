@@ -83,6 +83,8 @@ python -m pytest --cov=app --cov-report=term-missing
 ## Screenshots
 
 User: 
+<img width="1600" height="854" alt="WhatsApp Image 2026-12-13 at 6 45 31 PM (1)" src="https://github.com/user-attachments/assets/a5866640-d13e-4301-8a9c-75d63fc9552b" />
+
 
 Admin:
 
