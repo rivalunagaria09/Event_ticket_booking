@@ -93,7 +93,8 @@ User:
 
 <img width="1600" height="770" alt="WhatsApp Image 2026-12-13 at 6 55 11 PM (1)" src="https://github.com/user-attachments/assets/8ba5a00b-0e6f-4ea8-b281-497f0ca44520" />
 
-<img width="1600" height="770" alt="WhatsApp Image 2026-12-13 at 6 55 11 PM (1)" src="https://github.com/user-attachments/assets/6f989b53-28cb-4c7f-8f49-2c72c265ddfa" />
+<img width="1600" height="730" alt="WhatsApp Image 2026-12-13 at 6 56 21 PM (2)" src="https://github.com/user-attachments/assets/6a259ddb-d5f1-40c7-a330-8e18468365d6" />
+
 
 Admin:
 
