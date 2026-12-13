@@ -85,8 +85,25 @@ python -m pytest --cov=app --cov-report=term-missing
 User: 
 <img width="1600" height="854" alt="WhatsApp Image 2026-12-13 at 6 45 31 PM (1)" src="https://github.com/user-attachments/assets/a5866640-d13e-4301-8a9c-75d63fc9552b" />
 
+<img width="1600" height="715" alt="WhatsApp Image 2026-12-13 at 6 50 19 PM" src="https://github.com/user-attachments/assets/1392ba0f-db67-47dc-8662-345493fdb09c" />
+
+<img width="1600" height="862" alt="WhatsApp Image 2026-12-13 at 6 51 18 PM" src="https://github.com/user-attachments/assets/9f437022-5998-470d-bc6b-586156d7d06f" />
+
+<img width="1600" height="861" alt="WhatsApp Image 2026-12-13 at 6 53 25 PM" src="https://github.com/user-attachments/assets/b06d5ac1-c58c-4275-8845-0334b0e2d910" />
+
+<img width="1600" height="770" alt="WhatsApp Image 2026-12-13 at 6 55 11 PM (1)" src="https://github.com/user-attachments/assets/8ba5a00b-0e6f-4ea8-b281-497f0ca44520" />
+
+<img width="1600" height="770" alt="WhatsApp Image 2026-12-13 at 6 55 11 PM (1)" src="https://github.com/user-attachments/assets/6f989b53-28cb-4c7f-8f49-2c72c265ddfa" />
 
 Admin:
+
+<img width="1600" height="832" alt="WhatsApp Image 2026-12-13 at 6 59 08 PM (1)" src="https://github.com/user-attachments/assets/f7adc3ec-1d1b-4119-993b-85af5019277a" />
+
+<img width="1600" height="877" alt="WhatsApp Image 2026-12-13 at 7 00 07 PM (1)" src="https://github.com/user-attachments/assets/a5d82e0c-bd71-441a-a07c-3081a5aff84e" />
+
+<img width="1600" height="830" alt="WhatsApp Image 2026-12-13 at 7 02 19 PM (1)" src="https://github.com/user-attachments/assets/6ffe5188-abcc-4154-bcb0-b8816b388741" />
+
+<img width="1600" height="758" alt="WhatsApp Image 2026-12-13 at 7 02 46 PM (1)" src="https://github.com/user-attachments/assets/d8bd6f68-9614-4fd6-971b-a98f4b0f59b1" />
 
 
 ## Test report
